@@ -4,6 +4,10 @@ All notable changes to `spatie-laravel-medialibrary` will be documented in this 
 
 ## Unreleased
 
+## 0.2.0
+
+- Require `laravel-rust >=0.2.0`. Declare embedded migrations with the module-level `migrations!(fn ...)` macro that framework 0.2 requires.
+
 ## 0.1.4
 
 - Share existing PHP medialibrary v11 tables and storage through overridable PHP-column models and repositories, including integer/string morph keys and nullable legacy fields.

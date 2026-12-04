@@ -58,9 +58,7 @@ pub fn application(root: &Path) -> Application {
     application_with(root, MediaLibrary::new(), Events::default())
 }
 
-pub fn migrations() -> laravel::db::Migrations {
-    laravel::db::migrations!("tests/support/migrations")
-}
+laravel::db::migrations!(pub fn migrations = "tests/support/migrations");
 
 pub fn application_with(root: &Path, library: MediaLibrary, events: Events) -> Application {
     let root = root.to_owned();

@@ -1,6 +1,6 @@
 [package]
 name = "spatie-laravel-medialibrary"
-version = "0.1.4"
+version = "0.2.0"
 edition = "2024"
 rust-version = "1.99"
 license = "MIT"
@@ -29,7 +29,7 @@ path = "src/main.rs"
 required-features = ["runtime"]
 
 [dependencies]
-laravel = { package = "laravel-rust", version = ">=0.1.0, <1.0", default-features = false, features = ["database"] }
+laravel = { package = "laravel-rust", version = ">=0.2.0, <1.0", default-features = false, features = ["database"] }
 spatie-laravel-package-tools = { version = ">=0.1.5, <1.0", features = ["database"] }
 tokio = { version = "1", features = ["fs", "macros", "rt-multi-thread"] }
 tokio-util = { version = "0.7", features = ["io"] }
@@ -51,7 +51,7 @@ zip = { version = "9.8", default-features = false, features = ["deflate"] }
 aws-sdk-s3 = { version = "1", default-features = false, features = ["rt-tokio", "default-https-client"], optional = true }
 
 [dev-dependencies]
-laravel = { package = "laravel-rust", version = ">=0.1.0, <1.0", default-features = false, features = ["database-sqlite"] }
+laravel = { package = "laravel-rust", version = ">=0.2.0, <1.0", default-features = false, features = ["database-sqlite"] }
 
 [lints.rust]
 unsafe_code = "forbid"
