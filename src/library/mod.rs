@@ -24,6 +24,8 @@ use std::{
     sync::Arc,
 };
 
+db::migrations!(fn migrations = "migrations");
+
 mod conversions;
 mod file_adder;
 mod ingestion;
@@ -39,7 +41,7 @@ pub fn service_provider() -> Package {
         .config(|config, env| {
             config.set(Config::from_env(env));
         })
-        .migrations(db::migrations!("migrations"))
+        .migrations(migrations())
         .command::<maintenance::Clear>()
         .command::<maintenance::Regenerate>()
         .command::<maintenance::Clean>()
